@@ -1,4 +1,4 @@
-# Simple Dropbox Clone 
+# Simple Dropbox Clone - OS lab mini project
 
 ## Build
 $ make
